@@ -1,0 +1,364 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #222;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 7%;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #1976d2;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   CALCULATOR
+========================= */
+
+.calculator {
+    background: white;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    padding: 30px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+
+/* Controls */
+
+.top-controls {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+.top-controls label {
+    font-size: 14px;
+}
+
+select {
+    padding: 8px 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    margin-left: 5px;
+}
+
+
+/* =========================
+   MATRIX
+========================= */
+
+#matrixContainer {
+    display: flex;
+    justify-content: center;
+
+    overflow-x: auto;
+
+    padding: 20px;
+}
+
+
+/* Matrix brackets */
+
+.matrix-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bracket {
+    font-size: 70px;
+    font-weight: 200;
+    color: #444;
+}
+
+
+/* Grid */
+
+.matrix {
+    display: grid;
+    gap: 8px;
+}
+
+
+/* Input */
+
+.matrix input {
+    width: 65px;
+    height: 45px;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    border: 1px solid #bbb;
+    border-radius: 6px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.matrix input:hover {
+    border-color: #1976d2;
+}
+
+.matrix input:focus {
+    border-color: #1976d2;
+
+    box-shadow:
+        0 0 0 3px rgba(25,118,210,0.12);
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+button {
+    border: none;
+
+    padding: 11px 22px;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.solve-btn {
+    background: #1976d2;
+    color: white;
+}
+
+.solve-btn:hover {
+    background: #125ca5;
+}
+
+.example-btn {
+    background: #e8f1fb;
+    color: #1976d2;
+}
+
+.example-btn:hover {
+    background: #d5e7f8;
+}
+
+.clear-btn {
+    background: #eee;
+    color: #333;
+}
+
+.clear-btn:hover {
+    background: #ddd;
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+#result {
+    margin-top: 30px;
+}
+
+.result-card {
+    background: #f8fafc;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    padding: 20px;
+}
+
+.result-card h2 {
+    margin-bottom: 15px;
+}
+
+.solution {
+    font-size: 18px;
+
+    padding: 7px 0;
+}
+
+.step {
+    margin-top: 15px;
+
+    padding: 15px;
+
+    background: white;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+
+    overflow-x: auto;
+}
+
+
+/* Matrix shown in results */
+
+.result-matrix {
+    border-collapse: collapse;
+    margin: 10px 0;
+}
+
+.result-matrix td {
+    padding: 7px 13px;
+    text-align: center;
+}
+
+
+/* =========================
+   INFO
+========================= */
+
+.info {
+    margin-top: 40px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ddd;
+}
+
+.info h2 {
+    margin-bottom: 15px;
+}
+
+.info h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.equation {
+    background: #f5f7fa;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    line-height: 2;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    color: #777;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .top-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .calculator {
+        padding: 18px;
+    }
+
+}

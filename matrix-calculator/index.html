@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matrix Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Matrix Calculator</div>
+
+        <nav>
+            <a href="#">Matrix</a>
+            <a href="#">System of Equations</a>
+            <a href="#">Determinant</a>
+            <a href="#">Eigenvalues</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <h1>System of Linear Equations</h1>
+
+        <p class="description">
+            Enter the coefficients of your system into the input fields.
+            The calculator will solve the system using Gaussian Elimination.
+        </p>
+
+
+        <!-- Calculator Card -->
+        <section class="calculator">
+
+            <div class="top-controls">
+
+                <label>
+                    Number of equations:
+                    <select id="rows">
+                        <option value="2">2</option>
+                        <option value="3" selected>3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </label>
+
+                <label>
+                    Variables:
+                    <select id="cols">
+                        <option value="2">2</option>
+                        <option value="3" selected>3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </label>
+
+            </div>
+
+
+            <!-- Matrix -->
+            <div id="matrixContainer"></div>
+
+
+            <div class="buttons">
+
+                <button class="solve-btn" onclick="solveSystem()">
+                    Solve
+                </button>
+
+                <button class="example-btn" onclick="loadExample()">
+                    Example
+                </button>
+
+                <button class="clear-btn" onclick="clearMatrix()">
+                    Clean
+                </button>
+
+            </div>
+
+
+            <!-- Result -->
+            <div id="result"></div>
+
+        </section>
+
+
+        <!-- Information -->
+        <section class="info">
+
+            <h2>Gaussian Elimination</h2>
+
+            <p>
+                Gaussian elimination transforms an augmented matrix
+                into row echelon form to find the solution of a system
+                of linear equations.
+            </p>
+
+            <h3>Example</h3>
+
+            <div class="equation">
+                x + 2y + z = 11
+                <br>
+                2x + y + z = 12
+                <br>
+                x + 3y + 2z = 17
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 Matrix Calculator</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
